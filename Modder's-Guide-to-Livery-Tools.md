@@ -1,5 +1,3 @@
-##How to Author Liveries using This Tool"
-
 An active livery component is a named livery component in the json file. Most of the information about how the component modifies the aircraft is contained in the title of the component. This is broken into sections. These are described in the order they will appear. We'll keep a work in progress title line as we go in order to show the progression.
 
 `"name":`
