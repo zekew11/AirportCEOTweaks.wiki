@@ -12,5 +12,5 @@ Many of the new fields are arrays. Each entry in the array applies to an aircraf
 
 Example:
 
-`"name": "My Airline (Historic Liveries, Red Background)",/n
-"shortName": "My Airline"`
+`"name": "My Airline (Historic Liveries, Red Background)",`
+`"shortName": "My Airline"`
