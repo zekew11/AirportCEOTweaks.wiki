@@ -1,22 +1,30 @@
 # Welcome to the AirportCEOTweaks Wiki!
 
+## This page is currently being updated to reflect version 2.3.x, currently unreleased!
+
 **More information and release downloads available [on the forum](https://forum.apoglabs.com/t/mod-airportceotweaks-2-2-0-international/20253?u=zekew11)**
 
 # Current Features
-## Basic Cargo Flights
 
-**_This system is scheduled for overhaul and expansion. The information here will be made obsolete at that time._**
+## _placeholder_
+
+## Basic Cargo Flights
 
 ### As a player you'll see...
 
 * Certain mod-added airlines will request long turnaround times.
 * These airlines' flights will arrive and depart with no passengers.
-* These airlines' aircraft will not have lit cabin windows, even when using older mods in which this was previously the case.
+* These airlines' aircraft will (hopefully) not have lit cabin windows, even when using older mods in which this was previously the case.
 
 ### As a player you can configure...
 
 * What airlines are affected by editing "cargo airline flags" in the shift-F10 settings menu.
 * How much the turnaround bonus is altered for these "easier" flights.
+
+### As a modder you can...
+
+* Set your airline to operate new cargo-only aircraft.
+* Set your airline as cargo-only, which will convert per-existing aircraft to cargo aircraft as described above
 
 ## Flight Planner Enhancements
 
@@ -33,24 +41,25 @@
 _This feature is being actively expanded upon_
 ### As a player you'll see...
 
-* Mod-added airlines that define a home country code will operate routes to and from the home country.
+* Mod-added airlines that define a home country code or array of codes will operate routes to and from (and within) the home country(s).
 * All other airlines' (including vanilla fictional airlines) behave as before.
-* _Airlines with a home country in the schengen zone will treat the entire zone as "home" if the schengen visa game rule is on. This is subject to change._
+* Option to make a given modded airline fly exclusively within its home country(s).
 
 ### As a player you can configure...
 
 * The vanilla game rules around schengen rules and realistic international stands.
-* Exceptions to force some airlines to operate exclusively within the home country.
 
 ### As a modder you can...
 
 * Define a working country code for your airline in the vanilla json file.
+* Significantly more functionality as described here
 
 ## Airline "Personality" System
-**_This system is actively being redeveloped in version 2.3.x._**
 ### As a player you'll see...
 
 * Different airlines requesting different turnaround services.
+* Different flight sizes (8 sizes from tiny to jumbo) requesting different services.
+* Different default turnaround time duration based on the above.
 
 ### As a player you can configure...
 
