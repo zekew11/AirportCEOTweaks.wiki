@@ -28,3 +28,11 @@ _For airlines which only use new aircraft, it is reccommended to specify this/th
 * `"arrayForbiddenCountryCodes":[]` Extends the "nationality" system by forbidding any flights to or from the listed countries. Does not check player airport's country, as doing so would entirely eliminate flights from this airline.
 
 * `"remainWithinHomeCodes": true`  If true, airline cannot operate routes which have any endpoint outside of the Home Country(s) (either from `"countryCode"` or `"arrayHomeCountryCodes"`)
+
+* `"cargo": true` If true, airline only operates cargo service. Will automatically attempt to convert PAX aircraft to cargo configs by removing night windows, ect.
+
+---
+
+## Planned Features
+
+_WIP_
