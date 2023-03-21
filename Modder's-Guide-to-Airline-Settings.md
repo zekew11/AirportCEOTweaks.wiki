@@ -15,6 +15,7 @@ Many of the new fields are arrays. Each entry in the array applies to an aircraf
 * `"tweaksFleet":[]` If populated, will overwrite `"fleet":[]` when tweaks is installed.  
 > `"fleet":["B737800"],`  
 > `"tweaksFleet":["B737800",:B737900:]`  
+
 **_`"fleet"` must always contain at least one valid value, otherwise the airline will be hidden_**  
 _For airlines which only use new aircraft, it is reccommended to specify this/these in the original `"fleet"` section, and specify the aircraft pack as a dependency in the workshop_
 
