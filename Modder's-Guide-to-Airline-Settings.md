@@ -10,7 +10,7 @@ Many of the new fields are arrays. Each entry in the array applies to an aircraf
 
 * `"shortName": "name"` Will be used in some GUI elements to replace `name`. Does not need to be unique.
 
-> Example:
-> `"name": "My Airline (Historic Liveries, Red Background)",`
+> Example:  
+> `"name": "My Airline (Historic Liveries, Red Background)",`  
 > `"shortName": "My Airline"`
 
