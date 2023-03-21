@@ -16,8 +16,15 @@ Many of the new fields are arrays. Each entry in the array applies to an aircraf
 > `"fleet":["B737800"],`  
 > `"tweaksFleet":["B737800",:B737900:]`  
 
-**_`"fleet"` must always contain at least one valid value, otherwise the airline will be hidden_**  
+**`"fleet"` _must always contain at least one valid value, otherwise the airline will be hidden_**  
 _For airlines which only use new aircraft, it is reccommended to specify this/these in the original `"fleet"` section, and specify the aircraft pack as a dependency in the workshop_
 
+* `"tweaksFleetCount":[]` Overwrites `"fleetCount"` when teaks is installed. Future features will expect this to be a count of aircraft, not a ratio.  
+> `"fleetCount":[1],`  
+> `"tweaksFleetCount":[17,4]`  
 
+* `"arrayHomeCountryCodes":[]` Like countryCode but can accept multiple. Adds to countryCode if defined.
 
+* `"arrayForbiddenCountryCodes":[]` Extends the "nationality" system by forbidding any flights to or from the listed countries. Does not check player airport's country, as doing so would entirely eliminate flights from this airline.
+
+* `"remainWithinHomeCodes": true`  If true, airline cannot operate routes which have any endpoint outside of the Home Country(s) (either from `"countryCode"` or `"arrayHomeCountryCodes"`)
